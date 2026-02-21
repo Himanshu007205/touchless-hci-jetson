@@ -26,7 +26,6 @@ Run:
 
 Keys during runtime:  q = quit  |  d = toggle debug  |  r = reset state
 
-Author : Hackathon Team
 Target : Jetson Nano 4GB + USB webcam + VLC
 """
 
